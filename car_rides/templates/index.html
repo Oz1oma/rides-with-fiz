@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>rides with fiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body{
+            font-family: cursive;
+            background: url("{{ url_for('static', filename='sketchcar.jpg') }}") no-repeat center center fixed;
+            background-size: cover;
+            color: peachpuff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+    </style>
+</head>  
+
+<body>
+    <div class="dashboard">
+        <h1>Rides with fizz!🚗</h1>
+        <p>Welcome to the passenger seat.</p>
+
+        <div class="controls">
+            <button onclick="alert('Playing Oma`s playlist 🎶')">Radio</button>
+            <button onclick="alert('Found an old snack wrapper in the glovebox')">Glovebox</button>
+            <button onclick="alert('Taking the scenic route 🌆')">GPS</button>
+        </div>
+    </div>
+</body>
+</html>
