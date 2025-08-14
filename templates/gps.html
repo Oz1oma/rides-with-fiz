@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="gpspage">
+    <a href="{{ url_for('home')}}" class="nav-btn left">
+        <img src="{{url_for('static', filename='images/left-button.jpg')}}" class="nav-img">
+    </a>
+
+    <a href="{{url_for('snacks')}}" class="nav-btn right">
+        <img src="{{url_for('static', filename='images/right-button.jpg')}}" class="nav-img">
+    </a>
+
+    <div class="center-text">
+        <h1>YO!...so where we going?🤷🏾‍♀️😛</h1>
+        {% if choice %}
+            <h2 class="destination">{{choice}}</h2>
+        {% endif %}
+    </div>
+
+    <form method="post" class="click-form">
+        <button type="submit" class="click-btn">Click! Click!</button>
+    </form>
+</body>
+</html>

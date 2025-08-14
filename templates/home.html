@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rides with fiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>  
+
+<body class="homepage">
+
+    <div class="playlist-top-right">
+        <!-- Clickable playlist cover -->
+        <a href="https://open.spotify.com/playlist/1zh93Du6OC3NA8tZ8WYXNp?si=5c97be40d3174864" target="_blank">
+            <img src="{{url_for('static', filename='images/playlist-cover.jpg')}}" 
+                class="playlist-img">
+        </a>  
+    </div>
+
+    <div class="center-text">
+        <h1 id="time"></h1>
+    </div>
+    <script src="{{url_for('static', filename='time.js')}}"></script>
+
+    <div class="gps-button">
+        <a href="{{ url_for('gps')}}">
+            <img src="{{url_for('static', filename='images/right-button.jpg')}}"
+            class="gps-img">
+        </a>
+    </div>
+    
+    <div class="message-bottom">
+        <p>{{message}}</p>
+    </div>
+
+</body>
+</html>

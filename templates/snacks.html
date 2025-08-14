@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snacks page</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+
+<body class="snackspage">
+    <div id="snacks-page">
+        <a href="{{url_for('gps')}}" class="nav-btn left">
+            <img src="{{url_for('static',filename='images/left-button.jpg')}}" class="nav-img">
+        </a>
+
+        <a href="{{url_for('endpage')}}" class="nav-btn right">
+            <img src="{{url_for('static', filename='images/right-button.jpg')}}" class="nav-img">
+        </a>
+
+        <div class="center-text">
+            <h1>Snacks grab time??</h1>
+            <p class="subtext">Let's play rock, paper, scissors to decide who chooses where to go...🤪</p>
+        </div>
+    </div>
+
+    <button class="game-btn" id="startGameBtn" onclick="startGame()">START!!</button>
+
+
+    <div id="gameOverlay" class="overlay hidden">
+        <div class="overlay-content">
+            <h2 id="turnText">Oma's Turn</h2>
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">Rock</button>
+                <button class="choice-btn" data-choice="paper">Paper</button>
+                <button class="choice-btn" data-choice="scissors">Scissors</button>
+            </div>
+            <p id="roundResult"></p>
+            <p id="scoreText"></p>
+            <button id="pickDestinationBtn" class="hidden">Pick Destination</button>
+        </div>
+    </div>
+
+    <script src="{{url_for('static', filename='js/game.js')}}"></script>
+</body>
+</html>
